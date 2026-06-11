@@ -4,7 +4,17 @@
 
 Eco-Farm Connect là ứng dụng web di động giúp nông dân Việt Nam đăng bán nông sản dễ dàng với sự hỗ trợ của AI. Chỉ cần chụp ảnh sản phẩm, AI sẽ tự động phân tích chất lượng, đề xuất giá bán, và tạo nội dung tiếp thị.
 
-🌐 **Live Demo:** [eco-farm-connect.vercel.app](https://eco-farm-connect.vercel.app) _(sau khi deploy)_
+🌐 **Live Demo:** Tạo trên Vercel từ repo [github.com/maidinhkietbmt-sys/eco_farm_](https://github.com/maidinhkietbmt-sys/eco_farm_)
+
+---
+
+## 📸 Giao diện ứng dụng
+
+| Trang đăng nhập | Trang chủ nông dân | Học Python |
+|:---:|:---:|:---:|
+| <img src="screenshots/login.png" width="200" alt="Login"> | <img src="screenshots/farmer-home.png" width="200" alt="Farmer Home"> | <img src="screenshots/tutorial.png" width="200" alt="Tutorial"> |
+| **Bài tập Python** | **Hồ sơ cá nhân** |
+| <img src="screenshots/exercises.png" width="200" alt="Exercises"> | <img src="screenshots/profile.png" width="200" alt="Profile"> |
 
 ---
 
